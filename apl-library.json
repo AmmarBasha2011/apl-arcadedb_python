@@ -1,20 +1,20 @@
 {
-  "name": "arcadedb_python",
-  "package": "arcadedb-python",
-  "version": "1.0.0",
-  "title": "مكتبة arcadedb_python — مكتبة arcadedb_python للغة APL للغة APL",
-  "description": "مكتبة arcadedb_python للغة APL. كلمات عربية للغة APL تلف حزمة arcadedb_python.",
-  "entry": "arcadedb_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arcadedb-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arcadedb_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arcadedb_python"
+ "name": "arcadedb_python",
+ "package": "arcadedb-python",
+ "version": "1.0.0",
+ "title": "مكتبة arcadedb_python للغة APL",
+ "description": "مكتبة arcadedb_python للغة APL. كلمات عربية للغة APL تلف حزمة arcadedb_python.",
+ "entry": "arcadedb_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arcadedb-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arcadedb_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arcadedb_python"
 }
